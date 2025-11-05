@@ -31,7 +31,7 @@ src/
    Location.java      # Rooms/places and connections
    Player.java        # Player state, inventory, stats (e.g., blood pressure)
 ```
-Design choices emphasize **Single Responsibility**, **encapsulation** (private fields + getters/setters), **enums** for strong typing, and **input validation** for robustness. Static constants (e.g., `MAX_INVENTORY_SIZE`) centralize fixed values. fileciteturn0file0
+Design choices emphasize **Single Responsibility**, **encapsulation** (private fields + getters/setters), **enums** for strong typing, and **input validation** for robustness. Static constants (e.g., `MAX_INVENTORY_SIZE`) centralize fixed values.
 
 ---
 
