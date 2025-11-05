@@ -1,0 +1,30 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+*.tmp
+*.swp
+hs_err_pid*
+replay_pid*
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Coverage / reports
+.coverage
+jacoco.exec
+*.lcov
+site/
+
+# Secrets / env
+.env
+.env.*
+*.key
+*.pem
