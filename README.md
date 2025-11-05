@@ -10,14 +10,14 @@ A small text-based adventure game about surviving administrative chaos. Navigate
 - **Exploration:** Move between locations with cardinal directions (north/south/east/west).  
 - **Inventory & Items:** Pick up, drop, and list items to solve tasks.  
 - **NPC Interactions:** Talk to characters for hints or to progress.  
-- **Progress & Win/Lose:** Finish all required tasks to win; reaching critical blood pressure results in a game over. fileciteturn0file0
+- **Progress & Win/Lose:** Finish all required tasks to win; reaching critical blood pressure results in a game over.
 
 ---
 
 ## 🕹️ Gameplay & Commands
 From the in-game help and project report, the supported commands include:  
 `look`, `go <north|south|east|west>`, `take <item>`, `drop <item>`, `talk <character>`, `inventory`, `help`, `quit`.  
-Example flow: start with `help`, `take passport`, `go east`, `talk help`, then `progress fill form a37` when conditions are met. Win by completing all tasks; lose if blood pressure hits 200. fileciteturn0file0
+Example flow: start with `help`, `take passport`, `go east`, `talk help`, then `progress fill form a37` when conditions are met. Win by completing all tasks; lose if blood pressure hits 200.
 
 ---
 
@@ -68,7 +68,7 @@ java -cp out Game
 ## 📦 Repository Layout
 - `src/` — game source code (Java).  
 - `.gitignore` — IDE/build/OS ignores.  
-- `LICENSE` — choose MIT/Apache-2.0 as appropriate.
+- `LICENSE` — choose MIT as appropriate.
 
 ---
 
